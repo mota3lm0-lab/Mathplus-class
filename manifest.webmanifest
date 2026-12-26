@@ -1,0 +1,18 @@
+{
+  "name": "مساعد الفصل · Math+",
+  "short_name": "Math+",
+  "description": "تطبيق معلم الرياضيات: نقاط وسلوك، حضور وغياب، درجات أسبوعية، تقارير وشهادات — يعمل بدون إنترنت ويحفظ البيانات على جهازك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f4fb",
+  "theme_color": "#5b3fd6",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
